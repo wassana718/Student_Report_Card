@@ -1,4 +1,6 @@
-# Student Report card system
+# Student_Report_card_system
+
+# average_function()
 def calculate_avg(marks):
     total = 0 
     for score in marks.values():
@@ -14,7 +16,8 @@ def get_grade(avg):
         return "Grade: c"
     else:
         return "Fail"
-    
+
+# Display_report_Function()  
 def display_report(student):
     print("\n--- REPORT CARD ---")
     print("Name:", student["name"])
@@ -37,8 +40,8 @@ while True:
     subjects = ["Math", "Science", "English", "Computer", "Social"]
     marks = {}
 
-    for subject in subjects:
-        while True:
+    for subject in subjects:# while_loop_start
+         while True:
             try:
                 score = float(input(f"Enter marks for {subject}: "))
                 marks[subject] = score
@@ -57,7 +60,7 @@ while True:
         "grade": grade
     }
 
-    students.append(student)
+    students.append(student) # add_new _student
     display_report(student)
 
     # save to file 
